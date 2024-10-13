@@ -10,8 +10,8 @@
 
 ## Other ways to contribute
 
-1. You can share your ideas or resources in our [Github Discussion Board](https://github.com/gra3wy/gra3wy.github.io/discussions/categories/ideas).
-2. You can also reach out to us in [Discord](https://discord.gg/DhXS3xFAyk) with your resources.
+1. You can also reach out to us in [Discord](https://discord.gg/DhXS3xFAyk) with your resources or requests.
+2. You can share your ideas or resources in our [Github Discussion Board](https://github.com/gra3wy/gra3wy.github.io/discussions/categories/ideas).
 3. If you would like to push changes directly to the website, you can become a collaborator! 
    - Contact us in the Github Discussions or on Discord (see above for links).
    - We will ask to meet with you virtually to ensure that you are human and will use the space appropriately. If the meeting goes well, you will be added!
