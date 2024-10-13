@@ -16,5 +16,6 @@
    - Contact us in the Github Discussions or on Discord (see above for links).
    - We will ask to meet with you virtually to ensure that you are human and will use the space appropriately. If the meeting goes well, you will be added!
    - All pushed changes will be reviewed within 72 hours to 1 week, before being approved to go live on the website. We will need time to check the code and fix any potential problems.
+   - This site uses MkDocs & [Markdown](https://www.markdownguide.org/) (*click the link to learn more about this simple, easy to learn syntax*).
 
 
